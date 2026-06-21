@@ -1,0 +1,10 @@
+# Archivos de configuración local
+db.php
+
+# Carpetas de archivos subidos (opcional, si no quieres que se suban las fotos de prueba)
+# biometrics/*
+# uploads/*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.24
+gradio>=4.20
+huggingface-hub>=0.22
+onnxruntime>=1.22
+opencv-python-headless>=4.10
+Pillow>=11.0
+numpy>=2.1

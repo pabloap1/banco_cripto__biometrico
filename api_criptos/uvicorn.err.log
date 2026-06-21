@@ -1,0 +1,6 @@
+C:\Users\pablo\Documents\Codex\2026-06-20\ins\outputs\banco_cripto_biometrico\api_criptos\main.py:251: UserWarning: The parameters have been moved from the Blocks constructor to the launch() method in Gradio 6.0: theme. Please pass these parameters to launch() instead.
+  with gr.Blocks(title="Terminal Fintech - ESP32", theme=gr.themes.Default()) as interfaz:
+INFO:     Started server process [13164]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
